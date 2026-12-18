@@ -17,12 +17,10 @@ while True:
         break
     elif dimension == 3:
         shapeName = input("Enter name of shape (platonic solid): ").lower()
-        with open("H:/GAMR1520/rotatingCube/shapesData.json", mode = "r", encoding = "utf-8") as file:
+        with open("shapesData.json", mode = "r", encoding = "utf-8") as file:
             gridSize = 100
             shapeData = json.load(file)
-            models = [shapes.Model(shapeData[shapeName]["vertices"],shapeData[shapeName]["edgePairs"],size,Vector(20,20,0)),
-                      shapes.Model(shapeData["cube"]["vertices"],shapeData["cube"]["edgePairs"],size,Vector(40,40,0))]
-            models[0].rotateVertices(3,"y")
+            models = [shapes.Model(shapeData[shapeName]["vertices"],shapeData[shapeName]["edgePairs"],size,Vector(20,20,0))]
             #time.sleep(100)
         break
     else:

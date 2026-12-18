@@ -37,7 +37,7 @@ class Vector:
     def new(self):
         return Vector(self.x+1-1,self.y+1-1,self.z+1-1)
 
-    def rotate(self, angle: float, axis: str | Vector = "z"):
+    def rotate(self, angle: float, axis = "z"):
         cos = math.cos(angle)
         sin = math.sin(angle)
         if type(axis) == Vector:
